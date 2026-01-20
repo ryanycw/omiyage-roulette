@@ -28,8 +28,8 @@ const notoSerifJP = Noto_Serif_JP({
 });
 
 export const metadata: Metadata = {
-  title: '伴手禮抽獎 | 日本土產輪盤',
-  description: '日本旅遊伴手禮抽獎活動，轉動輪盤贏取精美日本土產！',
+  title: '萊送你伴手禮',
+  description: '很高興跟你做朋友，我在日本玩的很開心，想和大家分享這份開心！！',
   keywords: ['抽獎', '輪盤', '伴手禮', '日本土產', '抽獎活動'],
   icons: {
     icon: '/favicon.svg',
